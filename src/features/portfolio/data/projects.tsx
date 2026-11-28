@@ -43,6 +43,7 @@ export const PROJECTS: Project[] = [
     period: {
       start: "2026",
     },
+    link: "https://tuturloka.com",
     skills: ["Digital Innovation", "Culture", "Pitch"],
     description: `Entry in the Digital Innovation track of BUDAYA GO! 2026, heading to the Showcase in Jakarta on 18–19 December 2026.`,
   },
@@ -62,6 +63,7 @@ export const PROJECTS: Project[] = [
     title: "ATSAR",
     tagline: "Reference search with source tracking and validation",
     status: "prototype",
+    link: "https://atsarai.com",
     skills: ["Next.js", "TypeScript", "PostgreSQL", "MCP"],
     description: `Interface and services for searching references and knowledge, with source tracking and content validation exposed over MCP.`,
   },
